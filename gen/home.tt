@@ -4,6 +4,20 @@
 	'pushes' => [
 		{
 			'more' => 0,
+			'name' => 'man',
+			'path' => 'pub/www/site/man/index.html',
+			'refs' => [
+				{
+					'kind' => 'updated',
+					'name' => 'gh-pages',
+					'note' => '(+2)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1797291665
+		},
+		{
+			'more' => 0,
 			'name' => 'siteconf',
 			'path' => 'pub/project/siteconf/index.html',
 			'refs' => [
@@ -105,23 +119,16 @@
 				}
 			],
 			'time' => 1797242982
-		},
-		{
-			'more' => 0,
-			'name' => 'siteconf',
-			'path' => 'pub/project/siteconf/index.html',
-			'refs' => [
-				{
-					'kind' => 'created',
-					'name' => 'mac/master',
-					'note' => '(+1405)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1797241883
 		}
 	],
 	'recent' => [
+		{
+			'active' => 1797291665,
+			'blurb' => 'man pages',
+			'dir' => 'pub/www/site',
+			'name' => 'man',
+			'path' => 'pub/www/site/man/index.html'
+		},
 		{
 			'active' => 1797290796,
 			'blurb' => 'just conf',
@@ -142,13 +149,6 @@
 			'dir' => 'pub/www/site',
 			'name' => 'git',
 			'path' => 'pub/www/site/git/index.html'
-		},
-		{
-			'active' => 1797195643,
-			'blurb' => 'man pages',
-			'dir' => 'pub/www/site',
-			'name' => 'man',
-			'path' => 'pub/www/site/man/index.html'
 		},
 		{
 			'active' => 1796726735,
@@ -174,12 +174,12 @@
 			'path' => 'our/index.html'
 		},
 		{
-			'active' => 1797290796,
+			'active' => 1797291665,
 			'count' => 21,
 			'intro' => 'Public projects',
 			'name' => 'pub',
 			'path' => 'pub/index.html'
 		}
 	],
-	'updated' => 1797290796
+	'updated' => 1797291665
 } -%]
