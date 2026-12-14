@@ -1006,15 +1006,15 @@
          }
       },
       "pub/project/siteconf" : {
-         "meta" : "ebe2133aa871debe4c0c0a4b12e5fb82ce91ef8b",
+         "meta" : "cc3a2c03d7155b36ba2a330bd1c507d4d815e839",
          "repo" : {
-            "active" : 1797195059,
+            "active" : 1797290796,
             "blurb" : "just conf",
             "branch" : "master",
             "branches" : [
                {
                   "name" : "master",
-                  "time" : 1797194253
+                  "time" : 1797290708
                }
             ],
             "desc" : "just conf",
@@ -1027,15 +1027,81 @@
                      {
                         "kind" : "updated",
                         "name" : "master",
-                        "note" : "(+3)",
+                        "note" : "(+2)",
                         "type" : "branch"
                      }
                   ],
-                  "time" : 1797195059
+                  "time" : 1797290796
                },
                {
                   "more" : 0,
                   "refs" : [
+                     {
+                        "kind" : "updated",
+                        "name" : "master",
+                        "note" : "(+1)",
+                        "type" : "branch"
+                     }
+                  ],
+                  "time" : 1797289414
+               },
+               {
+                  "more" : 0,
+                  "refs" : [
+                     {
+                        "kind" : "updated",
+                        "name" : "master",
+                        "note" : "(+3)",
+                        "type" : "branch"
+                     }
+                  ],
+                  "time" : 1797288192
+               },
+               {
+                  "more" : 0,
+                  "refs" : [
+                     {
+                        "kind" : "updated",
+                        "name" : "master",
+                        "note" : "(+1)",
+                        "type" : "branch"
+                     }
+                  ],
+                  "time" : 1797244376
+               },
+               {
+                  "more" : 0,
+                  "refs" : [
+                     {
+                        "kind" : "updated",
+                        "name" : "master",
+                        "note" : "(+3)",
+                        "type" : "branch"
+                     }
+                  ],
+                  "time" : 1797242993
+               },
+               {
+                  "more" : 0,
+                  "refs" : [
+                     {
+                        "kind" : "deleted",
+                        "name" : "mac/master",
+                        "note" : "(-1408)",
+                        "type" : "branch"
+                     }
+                  ],
+                  "time" : 1797242989
+               },
+               {
+                  "more" : 0,
+                  "refs" : [
+                     {
+                        "kind" : "updated",
+                        "name" : "mac/master",
+                        "note" : "(+3)",
+                        "type" : "branch"
+                     },
                      {
                         "kind" : "updated",
                         "name" : "master",
@@ -1043,79 +1109,19 @@
                         "type" : "branch"
                      }
                   ],
-                  "time" : 1797190932
+                  "time" : 1797242982
                },
                {
                   "more" : 0,
                   "refs" : [
                      {
-                        "kind" : "updated",
-                        "name" : "master",
-                        "note" : "(-1+1)",
+                        "kind" : "created",
+                        "name" : "mac/master",
+                        "note" : "(+1405)",
                         "type" : "branch"
                      }
                   ],
-                  "time" : 1797160684
-               },
-               {
-                  "more" : 0,
-                  "refs" : [
-                     {
-                        "kind" : "updated",
-                        "name" : "master",
-                        "note" : "(+1)",
-                        "type" : "branch"
-                     }
-                  ],
-                  "time" : 1797160544
-               },
-               {
-                  "more" : 0,
-                  "refs" : [
-                     {
-                        "kind" : "updated",
-                        "name" : "master",
-                        "note" : "(+1)",
-                        "type" : "branch"
-                     }
-                  ],
-                  "time" : 1797159884
-               },
-               {
-                  "more" : 0,
-                  "refs" : [
-                     {
-                        "kind" : "updated",
-                        "name" : "master",
-                        "note" : "(+1)",
-                        "type" : "branch"
-                     }
-                  ],
-                  "time" : 1797159386
-               },
-               {
-                  "more" : 0,
-                  "refs" : [
-                     {
-                        "kind" : "updated",
-                        "name" : "master",
-                        "note" : "(+1)",
-                        "type" : "branch"
-                     }
-                  ],
-                  "time" : 1797158194
-               },
-               {
-                  "more" : 0,
-                  "refs" : [
-                     {
-                        "kind" : "updated",
-                        "name" : "master",
-                        "note" : "(+3)",
-                        "type" : "branch"
-                     }
-                  ],
-                  "time" : 1797153329
+                  "time" : 1797241883
                }
             ],
             "guest_ssh" : 0,
@@ -1132,28 +1138,36 @@
             "path" : "pub/project/siteconf",
             "tags" : [
                {
+                  "name" : "siteconf/v0.03_00",
+                  "time" : 1797290758
+               },
+               {
+                  "name" : "siteconf-ninja/v0.03_00",
+                  "time" : 1797289786
+               },
+               {
+                  "name" : "template-provider/v0.00_00",
+                  "time" : 1797289675
+               },
+               {
+                  "name" : "siteconf-task/v0.03_00",
+                  "time" : 1797289637
+               },
+               {
+                  "name" : "siteconf-redo/v0.03_00",
+                  "time" : 1797289545
+               },
+               {
+                  "name" : "siteconf-doit/v0.03_00",
+                  "time" : 1797289517
+               },
+               {
                   "name" : "siteconf-l10n/v0.03_00",
-                  "time" : 1797194351
+                  "time" : 1797289469
                },
                {
                   "name" : "genlib/v0.03_00",
                   "time" : 1797194337
-               },
-               {
-                  "name" : "siteconf-redo/v0.03_00",
-                  "time" : 1797193145
-               },
-               {
-                  "name" : "siteconf-ninja/v0.03_00",
-                  "time" : 1797193109
-               },
-               {
-                  "name" : "siteconf-task/v0.03_00",
-                  "time" : 1797192976
-               },
-               {
-                  "name" : "siteconf-doit/v0.03_00",
-                  "time" : 1797192852
                },
                {
                   "name" : "textdomain/v0.00_00",
@@ -1168,28 +1182,20 @@
                   "time" : 1797192591
                },
                {
-                  "name" : "template-provider/v0.00_00",
-                  "time" : 1797192543
-               },
-               {
-                  "name" : "siteconf/v0.03_00",
-                  "time" : 1797192126
-               },
-               {
                   "name" : "siteconf-l10n/v0.00_00",
                   "time" : 1795327184
                }
             ],
             "tip" : {
-               "sha" : "50b8b97f",
-               "subject" : "parameterize \"undefined {site_|base}url\"",
-               "time" : 1797194253
+               "sha" : "988cd61e",
+               "subject" : "match exact quotes in other spots",
+               "time" : 1797290708
             },
-            "updated" : 1797195059
+            "updated" : 1797290796
          }
       },
       "pub/project/trivnote" : {
-         "meta" : "7fe35b600d4af3c6828a9307067dedab5ba91553",
+         "meta" : "58a9108bb8d80b7b190d5341f0795bd26ab0960b",
          "repo" : {
             "active" : 1794170074,
             "blurb" : "my notes app :] (android only for now)",
@@ -1396,7 +1402,7 @@
                "subject" : "xterm alone is fine",
                "time" : 1794169774
             },
-            "updated" : 1795264566
+            "updated" : 1797218692
          }
       },
       "pub/school/wisc/sdc/fa-25/team" : {
@@ -1664,21 +1670,45 @@
          }
       },
       "pub/www/site/foss" : {
-         "meta" : "1693c211732860370c482b5059c1ac2a9db8f6f7",
+         "meta" : "7596df3688b716ea31a0787fbd502fdf6a43dc6e",
          "repo" : {
-            "active" : 1797195469,
+            "active" : 1797200901,
             "blurb" : "foss.rapidcow.org",
             "branch" : "gh-pages",
             "branches" : [
                {
                   "name" : "gh-pages",
-                  "time" : 1797195440
+                  "time" : 1797197806
                }
             ],
             "desc" : "foss.rapidcow.org",
             "desc_html" : "",
             "dir" : "pub/www/site",
             "events" : [
+               {
+                  "more" : 0,
+                  "refs" : [
+                     {
+                        "kind" : "updated",
+                        "name" : "gh-pages",
+                        "note" : "(-1+1)",
+                        "type" : "branch"
+                     }
+                  ],
+                  "time" : 1797200901
+               },
+               {
+                  "more" : 0,
+                  "refs" : [
+                     {
+                        "kind" : "updated",
+                        "name" : "gh-pages",
+                        "note" : "(+1)",
+                        "type" : "branch"
+                     }
+                  ],
+                  "time" : 1797200643
+               },
                {
                   "more" : 0,
                   "refs" : [
@@ -1750,30 +1780,6 @@
                      }
                   ],
                   "time" : 1796668685
-               },
-               {
-                  "more" : 0,
-                  "refs" : [
-                     {
-                        "kind" : "updated",
-                        "name" : "gh-pages",
-                        "note" : "(+1)",
-                        "type" : "branch"
-                     }
-                  ],
-                  "time" : 1796631792
-               },
-               {
-                  "more" : 0,
-                  "refs" : [
-                     {
-                        "kind" : "updated",
-                        "name" : "gh-pages",
-                        "note" : "(+17)",
-                        "type" : "branch"
-                     }
-                  ],
-                  "time" : 1796631642
                }
             ],
             "guest_ssh" : 0,
@@ -1787,29 +1793,41 @@
             "path" : "pub/www/site/foss",
             "tags" : [],
             "tip" : {
-               "sha" : "18ae698",
-               "subject" : "update checksum",
-               "time" : 1797195440
+               "sha" : "fce15c5",
+               "subject" : "qualify what i mean by \"portability\"",
+               "time" : 1797197806
             },
-            "updated" : 1797195469
+            "updated" : 1797200901
          }
       },
       "pub/www/site/git" : {
-         "meta" : "a762ace73f31a18bb140898c63eeda44f308c741",
+         "meta" : "b442f9e48bb7514c0967f32cfba52922e41fb1a5",
          "repo" : {
-            "active" : 1796999232,
+            "active" : 1797195957,
             "blurb" : "git.rapidcow.org without cgit",
             "branch" : "main",
             "branches" : [
                {
                   "name" : "main",
-                  "time" : 1796999205
+                  "time" : 1797195767
                }
             ],
             "desc" : "git.rapidcow.org without cgit",
             "desc_html" : "",
             "dir" : "pub/www/site",
             "events" : [
+               {
+                  "more" : 0,
+                  "refs" : [
+                     {
+                        "kind" : "updated",
+                        "name" : "main",
+                        "note" : "(+1)",
+                        "type" : "branch"
+                     }
+                  ],
+                  "time" : 1797195957
+               },
                {
                   "more" : 0,
                   "refs" : [
@@ -1893,18 +1911,6 @@
                      }
                   ],
                   "time" : 1796068948
-               },
-               {
-                  "more" : 0,
-                  "refs" : [
-                     {
-                        "kind" : "updated",
-                        "name" : "main",
-                        "note" : "(+1)",
-                        "type" : "branch"
-                     }
-                  ],
-                  "time" : 1795979943
                }
             ],
             "guest_ssh" : 0,
@@ -1918,11 +1924,11 @@
             "path" : "pub/www/site/git",
             "tags" : [],
             "tip" : {
-               "sha" : "6d698c2",
-               "subject" : "it's path not location now",
-               "time" : 1796999205
+               "sha" : "4711ff8",
+               "subject" : "./gen-repos",
+               "time" : 1797195767
             },
-            "updated" : 1796999232
+            "updated" : 1797195957
          }
       },
       "pub/www/site/home" : {

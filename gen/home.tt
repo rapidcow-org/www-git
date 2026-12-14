@@ -4,59 +4,31 @@
 	'pushes' => [
 		{
 			'more' => 0,
-			'name' => 'man',
-			'path' => 'pub/www/site/man/index.html',
+			'name' => 'siteconf',
+			'path' => 'pub/project/siteconf/index.html',
 			'refs' => [
 				{
 					'kind' => 'updated',
-					'name' => 'gh-pages',
-					'note' => '(+1)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1797195643
-		},
-		{
-			'more' => 0,
-			'name' => 'man',
-			'path' => 'pub/www/site/man/index.html',
-			'refs' => [
-				{
-					'kind' => 'updated',
-					'name' => 'gh-pages',
+					'name' => 'master',
 					'note' => '(+2)',
 					'type' => 'branch'
 				}
 			],
-			'time' => 1797195539
+			'time' => 1797290796
 		},
 		{
 			'more' => 0,
-			'name' => 'foss',
-			'path' => 'pub/www/site/foss/index.html',
+			'name' => 'siteconf',
+			'path' => 'pub/project/siteconf/index.html',
 			'refs' => [
 				{
 					'kind' => 'updated',
-					'name' => 'gh-pages',
+					'name' => 'master',
 					'note' => '(+1)',
 					'type' => 'branch'
 				}
 			],
-			'time' => 1797195469
-		},
-		{
-			'more' => 0,
-			'name' => 'foss',
-			'path' => 'pub/www/site/foss/index.html',
-			'refs' => [
-				{
-					'kind' => 'updated',
-					'name' => 'gh-pages',
-					'note' => '(+6)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1797195313
+			'time' => 1797289414
 		},
 		{
 			'more' => 0,
@@ -70,35 +42,7 @@
 					'type' => 'branch'
 				}
 			],
-			'time' => 1797195059
-		},
-		{
-			'more' => 0,
-			'name' => 'siteconf',
-			'path' => 'pub/project/siteconf/index.html',
-			'refs' => [
-				{
-					'kind' => 'updated',
-					'name' => 'master',
-					'note' => '(+5)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1797190932
-		},
-		{
-			'more' => 0,
-			'name' => 'siteconf',
-			'path' => 'pub/project/siteconf/index.html',
-			'refs' => [
-				{
-					'kind' => 'updated',
-					'name' => 'master',
-					'note' => '(-1+1)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1797160684
+			'time' => 1797288192
 		},
 		{
 			'more' => 0,
@@ -112,37 +56,99 @@
 					'type' => 'branch'
 				}
 			],
-			'time' => 1797160544
+			'time' => 1797244376
+		},
+		{
+			'more' => 0,
+			'name' => 'siteconf',
+			'path' => 'pub/project/siteconf/index.html',
+			'refs' => [
+				{
+					'kind' => 'updated',
+					'name' => 'master',
+					'note' => '(+3)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1797242993
+		},
+		{
+			'more' => 0,
+			'name' => 'siteconf',
+			'path' => 'pub/project/siteconf/index.html',
+			'refs' => [
+				{
+					'kind' => 'deleted',
+					'name' => 'mac/master',
+					'note' => '(-1408)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1797242989
+		},
+		{
+			'more' => 0,
+			'name' => 'siteconf',
+			'path' => 'pub/project/siteconf/index.html',
+			'refs' => [
+				{
+					'kind' => 'updated',
+					'name' => 'mac/master',
+					'note' => '(+3)',
+					'type' => 'branch'
+				},
+				{
+					'kind' => 'updated',
+					'name' => 'master',
+					'note' => '(+5)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1797242982
+		},
+		{
+			'more' => 0,
+			'name' => 'siteconf',
+			'path' => 'pub/project/siteconf/index.html',
+			'refs' => [
+				{
+					'kind' => 'created',
+					'name' => 'mac/master',
+					'note' => '(+1405)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1797241883
 		}
 	],
 	'recent' => [
 		{
-			'active' => 1797195643,
-			'blurb' => 'man pages',
-			'dir' => 'pub/www/site',
-			'name' => 'man',
-			'path' => 'pub/www/site/man/index.html'
-		},
-		{
-			'active' => 1797195469,
-			'blurb' => 'foss.rapidcow.org',
-			'dir' => 'pub/www/site',
-			'name' => 'foss',
-			'path' => 'pub/www/site/foss/index.html'
-		},
-		{
-			'active' => 1797195059,
+			'active' => 1797290796,
 			'blurb' => 'just conf',
 			'dir' => 'pub/project',
 			'name' => 'siteconf',
 			'path' => 'pub/project/siteconf/index.html'
 		},
 		{
-			'active' => 1796999232,
+			'active' => 1797200901,
+			'blurb' => 'foss.rapidcow.org',
+			'dir' => 'pub/www/site',
+			'name' => 'foss',
+			'path' => 'pub/www/site/foss/index.html'
+		},
+		{
+			'active' => 1797195957,
 			'blurb' => 'git.rapidcow.org without cgit',
 			'dir' => 'pub/www/site',
 			'name' => 'git',
 			'path' => 'pub/www/site/git/index.html'
+		},
+		{
+			'active' => 1797195643,
+			'blurb' => 'man pages',
+			'dir' => 'pub/www/site',
+			'name' => 'man',
+			'path' => 'pub/www/site/man/index.html'
 		},
 		{
 			'active' => 1796726735,
@@ -168,12 +174,12 @@
 			'path' => 'our/index.html'
 		},
 		{
-			'active' => 1797195643,
+			'active' => 1797290796,
 			'count' => 21,
 			'intro' => 'Public projects',
 			'name' => 'pub',
 			'path' => 'pub/index.html'
 		}
 	],
-	'updated' => 1797195643
+	'updated' => 1797290796
 } -%]
