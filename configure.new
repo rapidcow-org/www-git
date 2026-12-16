@@ -2,7 +2,7 @@
 #
 # configure -- written by `siteconf -i' version 0.03_00.
 #
-# options: -Sa=. -Dskel=skel -Dlib=lib -Dgen=gen -Dgitweb_base_url@=https://github.com/rapidcow/git.rapidcow.org/ -P web -Owww.site_url=https://git.rapidcow.org/ -MRdKw::WwW::GenGenLib::Template::Provider
+# options: -Sa=. -Dskel=skel -Dlib=lib -Dgen=gen -Dgitweb_base_url@=https://github.com/rapidcow-org/www-git/ -P web -Owww.site_url=https://git.rapidcow.org/ -MRdKw::WwW::GenGenLib::Template::Provider
 #
 
 use utf8;
@@ -68,6 +68,9 @@ BEGIN {
 
 my $prog = basename($cs->un_argv($0, { check => Encode::FB_PERLQQ() }));
 
+sub to_fs { $cs->to_fs(@_, { prog => $prog }); }
+sub un_fs { $cs->un_fs(@_, { prog => $prog }); }
+
 # Exit status.
 my $estat = 0;
 
@@ -78,7 +81,6 @@ BEGIN {
 		[ "RdKw::WwW::GenGenLib::Template::Provider", 0 ],
 		[ "RdKw::WwW::GenLib", "0.03_00" ],
 		[ "Template", 0 ],
-
 	);
 }
 
@@ -104,11 +106,14 @@ sub preset_finish
 {
 	my ($D, $O) = @_;
 	my ($site_url, $base_url) = qw( www/site_url www/base_url );
-	defined $O->{$site_url}
-		or die status 0, $cs->tagmsg(E => $cs->diag(__(
-		"missing %q option"), do { (my $n = $site_url) =~ tr|/|.|; $n; }));
-	eval { RdKw::WwW::GenLib::parse_base(@$O{$site_url, $base_url}); 1; }
-		or die $cs->tagmsg(E => $@);
+	# Both options are optional and nullable, and a missing one is undef.
+	# A page that locates `/x' or `//x' should JUST-NEED them.  parse_base
+	# fills in an undef base_url from site_url.  With both undef, locate
+	# makes only relative paths.
+	if (defined $O->{$site_url} || defined $O->{$base_url}) {
+		eval { RdKw::WwW::GenLib::parse_base(@$O{$site_url, $base_url}) }
+			or die $cs->tagmsg(E => $@);
+	}
 }
 
 BEGIN {
@@ -142,9 +147,6 @@ BEGIN {
 	}
 }
 
-sub to_fs { $cs->to_fs(@_, { prog => $prog }); }
-sub un_fs { $cs->un_fs(@_, { prog => $prog }); }
-
 # Quotes for POSIX shell (/bin/sh).
 # Ported from SiteConf.pm.
 sub shell_quote
@@ -174,7 +176,7 @@ our %Dd = (
 	c => "temp",
 	e => ".ok",
 	gen => "gen",
-	gitweb_base_url => "https://github.com/rapidcow/git.rapidcow.org/",
+	gitweb_base_url => "https://github.com/rapidcow-org/www-git/",
 	lib => "lib",
 	skel => "skel",
 );
@@ -190,13 +192,13 @@ our %OK = ();
 # The default may be a plain scalar or a lambda that
 # returns the format parameters passed to $cs->diag.
 our @DHELP = (
-	[ '-DA', N__('Project root, seen from current directory'), $Dd{A} ],
-	[ '-DB', N__('Build directory, seen from the source tree'), $Dd{B} ],
-	[ '-Da', N__('Source directory, seen from the source tree'), $Dd{a} ],
-	[ '-Db', N__('Target directory, seen from the build directory'), $Dd{b} ],
-	[ '-Dc', N__('Cache directory, seen from the build directory'), $Dd{c} ],
-	[ '-DR', N__('Transformation rules, from current directory'), $Dd{R} ],
-	[ '-DF', N__('Manifest, from current directory'), $Dd{F} ],
+	[ '-DA', N__('Project root, from current directory'), $Dd{A} ],
+	[ '-DB', N__('Build directory, from the source tree'), $Dd{B} ],
+	[ '-Da', N__('Source directory, from the source tree'), $Dd{a} ],
+	[ '-Db', N__('Target directory, from the build directory'), $Dd{b} ],
+	[ '-Dc', N__('Cache directory, from the build directory'), $Dd{c} ],
+	[ '-DR', N__('Makefile, from the current directory'), $Dd{R} ],
+	[ '-DF', N__('Manifest, from the current directory'), $Dd{F} ],
 	[ '-De', N__('Directory marker'), $Dd{e} ],
 	[ "-Dgen", "", $Dd{gen} ],
 	[ "-Dgitweb_base_url", "", $Dd{gitweb_base_url} ],
