@@ -4,19 +4,31 @@
  # GENERATED: gen-repos (edits will be lost)
 -%]
 [% r = {
-	'active' => 1797195957,
+	'active' => 1797387375,
 	'blurb' => 'git.rapidcow.org without cgit',
 	'branch' => 'main',
 	'branches' => [
 		{
 			'name' => 'main',
-			'time' => 1797195767
+			'time' => 1797387271
 		}
 	],
 	'desc' => 'git.rapidcow.org without cgit',
 	'desc_html' => '',
 	'dir' => 'pub/www/site',
 	'events' => [
+		{
+			'more' => 0,
+			'refs' => [
+				{
+					'kind' => 'updated',
+					'name' => 'main',
+					'note' => '(+4)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1797387375
+		},
 		{
 			'more' => 0,
 			'refs' => [
@@ -100,18 +112,6 @@
 				}
 			],
 			'time' => 1796673154
-		},
-		{
-			'more' => 0,
-			'refs' => [
-				{
-					'kind' => 'updated',
-					'name' => 'main',
-					'note' => '(+2)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1796068948
 		}
 	],
 	'guest_ssh' => 0,
@@ -125,10 +125,10 @@
 	'path' => 'pub/www/site/git/index.html',
 	'tags' => [],
 	'tip' => {
-		'sha' => '4711ff8',
-		'subject' => './gen-repos',
-		'time' => 1797195767
+		'sha' => 'e2302d5',
+		'subject' => 'upgrade + reconf github origin, actually',
+		'time' => 1797387271
 	},
-	'updated' => 1797195957
+	'updated' => 1797387375
 } -%]
 [% PROCESS "${D.skel}/repo.html" -%]
