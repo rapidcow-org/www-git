@@ -4,19 +4,55 @@
  # GENERATED: gen-repos (edits will be lost)
 -%]
 [% r = {
-	'active' => 1797290796,
+	'active' => 1797385525,
 	'blurb' => 'just conf',
 	'branch' => 'master',
 	'branches' => [
 		{
 			'name' => 'master',
-			'time' => 1797290708
+			'time' => 1797385109
 		}
 	],
 	'desc' => 'just conf',
 	'desc_html' => '',
 	'dir' => 'pub/project',
 	'events' => [
+		{
+			'more' => 0,
+			'refs' => [
+				{
+					'kind' => 'updated',
+					'name' => 'master',
+					'note' => '(+5)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1797385280
+		},
+		{
+			'more' => 0,
+			'refs' => [
+				{
+					'kind' => 'updated',
+					'name' => 'master',
+					'note' => '(+3)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1797378470
+		},
+		{
+			'more' => 0,
+			'refs' => [
+				{
+					'kind' => 'updated',
+					'name' => 'master',
+					'note' => '(+5)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1797354035
+		},
 		{
 			'more' => 0,
 			'refs' => [
@@ -76,48 +112,6 @@
 				}
 			],
 			'time' => 1797242993
-		},
-		{
-			'more' => 0,
-			'refs' => [
-				{
-					'kind' => 'deleted',
-					'name' => 'mac/master',
-					'note' => '(-1408)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1797242989
-		},
-		{
-			'more' => 0,
-			'refs' => [
-				{
-					'kind' => 'updated',
-					'name' => 'mac/master',
-					'note' => '(+3)',
-					'type' => 'branch'
-				},
-				{
-					'kind' => 'updated',
-					'name' => 'master',
-					'note' => '(+5)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1797242982
-		},
-		{
-			'more' => 0,
-			'refs' => [
-				{
-					'kind' => 'created',
-					'name' => 'mac/master',
-					'note' => '(+1405)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1797241883
 		}
 	],
 	'guest_ssh' => 0,
@@ -134,8 +128,20 @@
 	'path' => 'pub/project/siteconf/index.html',
 	'tags' => [
 		{
+			'name' => 'siteconf-l10n/v0.03_00',
+			'time' => 1797385240
+		},
+		{
 			'name' => 'siteconf/v0.03_00',
-			'time' => 1797290758
+			'time' => 1797385175
+		},
+		{
+			'name' => 'codesets/v0.00_00',
+			'time' => 1797376432
+		},
+		{
+			'name' => 'gengenlib/v0.01_00',
+			'time' => 1797376412
 		},
 		{
 			'name' => 'siteconf-ninja/v0.03_00',
@@ -158,10 +164,6 @@
 			'time' => 1797289517
 		},
 		{
-			'name' => 'siteconf-l10n/v0.03_00',
-			'time' => 1797289469
-		},
-		{
 			'name' => 'genlib/v0.03_00',
 			'time' => 1797194337
 		},
@@ -170,23 +172,15 @@
 			'time' => 1797192793
 		},
 		{
-			'name' => 'codesets/v0.00_00',
-			'time' => 1797192640
-		},
-		{
-			'name' => 'gengenlib/v0.01_00',
-			'time' => 1797192591
-		},
-		{
 			'name' => 'siteconf-l10n/v0.00_00',
 			'time' => 1795327184
 		}
 	],
 	'tip' => {
-		'sha' => '988cd61e',
-		'subject' => 'match exact quotes in other spots',
-		'time' => 1797290708
+		'sha' => 'f5d5ca8a',
+		'subject' => 'add tests for -g -o',
+		'time' => 1797385109
 	},
-	'updated' => 1797290796
+	'updated' => 1797385525
 } -%]
 [% PROCESS "${D.skel}/repo.html" -%]
