@@ -4,19 +4,31 @@
  # GENERATED: gen-repos (edits will be lost)
 -%]
 [% r = {
-	'active' => 1797387375,
+	'active' => 1797387992,
 	'blurb' => 'git.rapidcow.org without cgit',
 	'branch' => 'main',
 	'branches' => [
 		{
 			'name' => 'main',
-			'time' => 1797387271
+			'time' => 1797387868
 		}
 	],
 	'desc' => 'git.rapidcow.org without cgit',
 	'desc_html' => '',
 	'dir' => 'pub/www/site',
 	'events' => [
+		{
+			'more' => 0,
+			'refs' => [
+				{
+					'kind' => 'updated',
+					'name' => 'main',
+					'note' => '(+2)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1797387992
+		},
 		{
 			'more' => 0,
 			'refs' => [
@@ -100,18 +112,6 @@
 				}
 			],
 			'time' => 1796673667
-		},
-		{
-			'more' => 0,
-			'refs' => [
-				{
-					'kind' => 'updated',
-					'name' => 'main',
-					'note' => '(+8)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1796673154
 		}
 	],
 	'guest_ssh' => 0,
@@ -125,10 +125,10 @@
 	'path' => 'pub/www/site/git/index.html',
 	'tags' => [],
 	'tip' => {
-		'sha' => 'e2302d5',
-		'subject' => 'upgrade + reconf github origin, actually',
-		'time' => 1797387271
+		'sha' => '8d79a3b',
+		'subject' => 'have skel/layout.html on gitweb_base_url',
+		'time' => 1797387868
 	},
-	'updated' => 1797387375
+	'updated' => 1797387992
 } -%]
 [% PROCESS "${D.skel}/repo.html" -%]
