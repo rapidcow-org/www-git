@@ -1029,7 +1029,7 @@
                   "time" : 1797992016
                },
                {
-                  "name" : "workshop/demo-ç½ç«",
+                  "name" : "workshop/demo-Ã§Â½ÂÃ§Â«Â",
                   "time" : 1797747837
                }
             ],
@@ -1825,21 +1825,33 @@
          }
       },
       "pub/www/site/git" : {
-         "meta" : "c7705a7f8fbc58bcb40da1cde2e7bb751db81424",
+         "meta" : "1a5dc4f2fb35be1627c4f2ed797721f981d136b5",
          "repo" : {
-            "active" : 1797535797,
+            "active" : 1798075925,
             "blurb" : "git.rapidcow.org without cgit",
             "branch" : "main",
             "branches" : [
                {
                   "name" : "main",
-                  "time" : 1797535719
+                  "time" : 1798075711
                }
             ],
             "desc" : "git.rapidcow.org without cgit",
             "desc_html" : "",
             "dir" : "pub/www/site",
             "events" : [
+               {
+                  "more" : 0,
+                  "refs" : [
+                     {
+                        "kind" : "updated",
+                        "name" : "main",
+                        "note" : "(+1)",
+                        "type" : "branch"
+                     }
+                  ],
+                  "time" : 1798075925
+               },
                {
                   "more" : 0,
                   "refs" : [
@@ -1923,18 +1935,6 @@
                      }
                   ],
                   "time" : 1796995794
-               },
-               {
-                  "more" : 0,
-                  "refs" : [
-                     {
-                        "kind" : "updated",
-                        "name" : "main",
-                        "note" : "(+1)",
-                        "type" : "branch"
-                     }
-                  ],
-                  "time" : 1796676313
                }
             ],
             "guest_ssh" : 0,
@@ -1948,11 +1948,11 @@
             "path" : "pub/www/site/git",
             "tags" : [],
             "tip" : {
-               "sha" : "4baa228",
-               "subject" : "./gen-repos",
-               "time" : 1797535719
+               "sha" : "737fac6",
+               "subject" : "./gen-repos?",
+               "time" : 1798075711
             },
-            "updated" : 1797535797
+            "updated" : 1798075925
          }
       },
       "pub/www/site/home" : {

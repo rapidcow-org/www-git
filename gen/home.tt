@@ -4,6 +4,20 @@
 	'pushes' => [
 		{
 			'more' => 0,
+			'name' => 'git',
+			'path' => 'pub/www/site/git/index.html',
+			'refs' => [
+				{
+					'kind' => 'updated',
+					'name' => 'main',
+					'note' => '(+1)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1798075925
+		},
+		{
+			'more' => 0,
 			'name' => 'man',
 			'path' => 'pub/www/site/man/index.html',
 			'refs' => [
@@ -111,23 +125,16 @@
 				}
 			],
 			'time' => 1797997066
-		},
-		{
-			'more' => 0,
-			'name' => 'siteconf',
-			'path' => 'pub/project/siteconf/index.html',
-			'refs' => [
-				{
-					'kind' => 'updated',
-					'name' => 'claude/want-going-on',
-					'note' => '(+1)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1797996930
 		}
 	],
 	'recent' => [
+		{
+			'active' => 1798075925,
+			'blurb' => 'git.rapidcow.org without cgit',
+			'dir' => 'pub/www/site',
+			'name' => 'git',
+			'path' => 'pub/www/site/git/index.html'
+		},
 		{
 			'active' => 1798023656,
 			'blurb' => 'man pages',
@@ -141,13 +148,6 @@
 			'dir' => 'pub/project',
 			'name' => 'siteconf',
 			'path' => 'pub/project/siteconf/index.html'
-		},
-		{
-			'active' => 1797535797,
-			'blurb' => 'git.rapidcow.org without cgit',
-			'dir' => 'pub/www/site',
-			'name' => 'git',
-			'path' => 'pub/www/site/git/index.html'
 		},
 		{
 			'active' => 1797390867,
@@ -180,12 +180,12 @@
 			'path' => 'our/index.html'
 		},
 		{
-			'active' => 1798023656,
+			'active' => 1798075925,
 			'count' => 20,
 			'intro' => 'Public projects',
 			'name' => 'pub',
 			'path' => 'pub/index.html'
 		}
 	],
-	'updated' => 1798023656
+	'updated' => 1798075925
 } -%]
