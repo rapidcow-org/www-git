@@ -163,7 +163,7 @@ my %cache;
 if (-e $CACHE) {
 	open my $fh, '<:raw', $CACHE or die "$CACHE: $!\n";
 	local $/;
-	my $c = $json->decode(<$fh>);
+	my $c = $json->decode(Encode::decode('UTF-8', <$fh>));
 	%cache = %{ $c->{repos} } if ref $c eq 'HASH' && ($c->{version} // 0) == 1;
 }
 
