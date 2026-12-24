@@ -11,7 +11,7 @@
             "desc_html" : "",
             "dir" : "our/package",
             "events" : [],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [],
             "name" : "artix",
             "nbranches" : 0,
@@ -32,7 +32,7 @@
             "desc_html" : "",
             "dir" : "our/package",
             "events" : [],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [],
             "name" : "freebsd",
             "nbranches" : 0,
@@ -143,7 +143,7 @@
                   "time" : 1794507021
                }
             ],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [],
             "name" : "homebrew",
             "nbranches" : 1,
@@ -289,7 +289,7 @@
                   "time" : 1781642079
                }
             ],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [
                "<a href=\"https://github.com/rapidcow/p5-Algo-BSearch\">https://github.com/rapidcow/p5-Algo-BSearch</a>.git",
                "<a href=\"https://gitlab.com/rapidcow/p5-algo-bsearch\">https://gitlab.com/rapidcow/p5-algo-bsearch</a>.git",
@@ -384,7 +384,7 @@
                   "time" : 1793773771
                }
             ],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [
                "<a href=\"https://github.com/rapidcow/p5-IPC-Unix\">https://github.com/rapidcow/p5-IPC-Unix</a>.git",
                "<a href=\"https://gitlab.com/rapidcow/p5-IPC-Unix\">https://gitlab.com/rapidcow/p5-IPC-Unix</a>.git",
@@ -509,7 +509,7 @@
                   "time" : 1780008821
                }
             ],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [
                "<a href=\"https://codeberg.org/rapidcow/p5-List-Search\">https://codeberg.org/rapidcow/p5-List-Search</a>.git",
                "<a href=\"https://github.com/rapidcow/p5-List-Search\">https://github.com/rapidcow/p5-List-Search</a>.git",
@@ -586,7 +586,7 @@
                   "time" : 1795227057
                }
             ],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [
                "<a href=\"https://bitbucket.org/rapidcow/liblist/src/main/\">https://bitbucket.org/rapidcow/liblist</a>.git",
                "<a href=\"https://github.com/rapidcow/liblist\">https://github.com/rapidcow/liblist</a>.git",
@@ -648,7 +648,7 @@
                   "time" : 1795227041
                }
             ],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [
                "<a href=\"https://bitbucket.org/rapidcow/libmail/src/main/\">https://bitbucket.org/rapidcow/libmail</a>.git",
                "<a href=\"https://github.com/rapidcow/libmail\">https://github.com/rapidcow/libmail</a>.git",
@@ -1029,7 +1029,7 @@
                   "time" : 1797992016
                },
                {
-                  "name" : "workshop/demo-Ã§Â½ÂÃ§Â«Â",
+                  "name" : "workshop/demo-ç½ç«",
                   "time" : 1797747837
                }
             ],
@@ -1586,7 +1586,7 @@
                   "time" : 1781127662
                }
             ],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [],
             "name" : "team",
             "nbranches" : 12,
@@ -1678,7 +1678,7 @@
                   "time" : 1793775513
                }
             ],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [],
             "name" : "blog",
             "nbranches" : 1,
@@ -1996,7 +1996,7 @@
                   "time" : 1795257474
                }
             ],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [],
             "name" : "home",
             "nbranches" : 1,
@@ -2460,7 +2460,7 @@
             "desc_html" : "",
             "dir" : "pub/www/site",
             "events" : [],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [],
             "name" : "preview",
             "nbranches" : 0,
@@ -2543,7 +2543,7 @@
                   "time" : 1795256505
                }
             ],
-            "guest_ssh" : 1,
+            "guest_ssh" : 0,
             "mirrors" : [
                "<a href=\"https://github.com/rapidcow/status.rapidcow.org\">https://github.com/rapidcow/status.rapidcow.org</a>.git",
                "<a href=\"https://gitlab.com/rapidcow/status.rapidcow.org\">https://gitlab.com/rapidcow/status.rapidcow.org</a>.git"
