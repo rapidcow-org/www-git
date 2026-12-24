@@ -159,10 +159,11 @@ sub ssh_run {
 # ------------------------------------------------------------------
 # Cache
 # ------------------------------------------------------------------
-my $json = JSON::PP->new->utf8->canonical->pretty;
+# Keep JSON as characters. put() encodes all output as UTF-8.
+my $json = JSON::PP->new->canonical->pretty;
 my %cache;
 if (-e $CACHE) {
-	open my $fh, '<:raw', $CACHE or die "$CACHE: $!\n";
+	open my $fh, '<:encoding(UTF-8)', $CACHE or die "$CACHE: $!\n";
 	local $/;
 	my $c = $json->decode(<$fh>);
 	%cache = %{ $c->{repos} } if ref $c eq 'HASH' && ($c->{version} // 0) == 1;
