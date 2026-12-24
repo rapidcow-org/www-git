@@ -1006,27 +1006,15 @@
          }
       },
       "pub/project/siteconf" : {
-         "meta" : "b4aa2ce008e50bde322c312cf2612741f5e725ed",
+         "meta" : "644a32fda16a00be1858e732ddf6deacbf6a699b",
          "repo" : {
-            "active" : 1798023596,
+            "active" : 1798077444,
             "blurb" : "just conf",
             "branch" : "master",
             "branches" : [
                {
                   "name" : "master",
                   "time" : 1798023430
-               },
-               {
-                  "name" : "claude/exit-status",
-                  "time" : 1798000815
-               },
-               {
-                  "name" : "claude/want-going-on",
-                  "time" : 1797997397
-               },
-               {
-                  "name" : "claude/graph-canonpath",
-                  "time" : 1797992016
                },
                {
                   "name" : "workshop/demo-网站",
@@ -1037,6 +1025,30 @@
             "desc_html" : "",
             "dir" : "pub/project",
             "events" : [
+               {
+                  "more" : 0,
+                  "refs" : [
+                     {
+                        "kind" : "deleted",
+                        "name" : "claude/exit-status",
+                        "note" : "(-1517)",
+                        "type" : "branch"
+                     },
+                     {
+                        "kind" : "deleted",
+                        "name" : "claude/graph-canonpath",
+                        "note" : "(-1506)",
+                        "type" : "branch"
+                     },
+                     {
+                        "kind" : "deleted",
+                        "name" : "claude/want-going-on",
+                        "note" : "(-1513)",
+                        "type" : "branch"
+                     }
+                  ],
+                  "time" : 1798077444
+               },
                {
                   "more" : 0,
                   "refs" : [
@@ -1132,18 +1144,6 @@
                      }
                   ],
                   "time" : 1797996274
-               },
-               {
-                  "more" : 0,
-                  "refs" : [
-                     {
-                        "kind" : "updated",
-                        "name" : "claude/want-going-on",
-                        "note" : "(-3+3)",
-                        "type" : "branch"
-                     }
-                  ],
-                  "time" : 1797996242
                }
             ],
             "guest_ssh" : 0,
@@ -1154,10 +1154,10 @@
                "<a href=\"https://gitee.com/rapidcow/siteconf\">https://gitee.com/rapidcow/siteconf</a>.git",
                "<a href=\"https://gitcode.com/rapidcow/siteconf\">https://gitcode.com/rapidcow/siteconf</a>.git",
                "<a href=\"https://tangled.org/rapidcow.org/siteconf\">https://tangled.org/rapidcow.org/siteconf</a>.git",
-               "<a href=\"https://tangled.org/did:plc:6if5z72txm3izpjqn5i6om5n/siteconf\">https://tangled.org:did:plc:6if5z72txm3izpjqn5i6om5n/siteconf</a>.git"
+               "<a href=\"https://tangled.org/did:plc:6if5z72txm3izpjqn5i6om5n/siteconf\">https://tangled.org/did:plc:6if5z72txm3izpjqn5i6om5n/siteconf</a>.git"
             ],
             "name" : "siteconf",
-            "nbranches" : 5,
+            "nbranches" : 2,
             "ntags" : 42,
             "path" : "pub/project/siteconf",
             "tags" : [
@@ -1215,7 +1215,7 @@
                "subject" : "reinstate ${U+ I<hex> }",
                "time" : 1798023430
             },
-            "updated" : 1798023596
+            "updated" : 1798077444
          }
       },
       "pub/project/trivnote" : {
@@ -1825,21 +1825,33 @@
          }
       },
       "pub/www/site/git" : {
-         "meta" : "1a5dc4f2fb35be1627c4f2ed797721f981d136b5",
+         "meta" : "ad37d275f97afaf50eeaeef8413367ac599b73bc",
          "repo" : {
-            "active" : 1798075925,
+            "active" : 1798077303,
             "blurb" : "git.rapidcow.org without cgit",
             "branch" : "main",
             "branches" : [
                {
                   "name" : "main",
-                  "time" : 1798075711
+                  "time" : 1798077166
                }
             ],
             "desc" : "git.rapidcow.org without cgit",
             "desc_html" : "",
             "dir" : "pub/www/site",
             "events" : [
+               {
+                  "more" : 0,
+                  "refs" : [
+                     {
+                        "kind" : "updated",
+                        "name" : "main",
+                        "note" : "(+7)",
+                        "type" : "branch"
+                     }
+                  ],
+                  "time" : 1798077303
+               },
                {
                   "more" : 0,
                   "refs" : [
@@ -1923,18 +1935,6 @@
                      }
                   ],
                   "time" : 1796998957
-               },
-               {
-                  "more" : 0,
-                  "refs" : [
-                     {
-                        "kind" : "updated",
-                        "name" : "main",
-                        "note" : "(+3)",
-                        "type" : "branch"
-                     }
-                  ],
-                  "time" : 1796995794
                }
             ],
             "guest_ssh" : 0,
@@ -1948,11 +1948,11 @@
             "path" : "pub/www/site/git",
             "tags" : [],
             "tip" : {
-               "sha" : "737fac6",
-               "subject" : "./gen-repos?",
-               "time" : 1798075711
+               "sha" : "cee5dbf",
+               "subject" : "gpt try",
+               "time" : 1798077166
             },
-            "updated" : 1798075925
+            "updated" : 1798077303
          }
       },
       "pub/www/site/home" : {

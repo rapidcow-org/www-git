@@ -4,6 +4,46 @@
 	'pushes' => [
 		{
 			'more' => 0,
+			'name' => 'siteconf',
+			'path' => 'pub/project/siteconf/index.html',
+			'refs' => [
+				{
+					'kind' => 'deleted',
+					'name' => 'claude/exit-status',
+					'note' => '(-1517)',
+					'type' => 'branch'
+				},
+				{
+					'kind' => 'deleted',
+					'name' => 'claude/graph-canonpath',
+					'note' => '(-1506)',
+					'type' => 'branch'
+				},
+				{
+					'kind' => 'deleted',
+					'name' => 'claude/want-going-on',
+					'note' => '(-1513)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1798077444
+		},
+		{
+			'more' => 0,
+			'name' => 'git',
+			'path' => 'pub/www/site/git/index.html',
+			'refs' => [
+				{
+					'kind' => 'updated',
+					'name' => 'main',
+					'note' => '(+7)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1798077303
+		},
+		{
+			'more' => 0,
 			'name' => 'git',
 			'path' => 'pub/www/site/git/index.html',
 			'refs' => [
@@ -91,45 +131,18 @@
 				}
 			],
 			'time' => 1797998948
-		},
-		{
-			'more' => 0,
-			'name' => 'siteconf',
-			'path' => 'pub/project/siteconf/index.html',
-			'refs' => [
-				{
-					'kind' => 'updated',
-					'name' => 'claude/want-going-on',
-					'note' => '(-1+2)',
-					'type' => 'branch'
-				},
-				{
-					'kind' => 'updated',
-					'name' => 'master',
-					'note' => '(+7)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1797997709
-		},
-		{
-			'more' => 0,
-			'name' => 'siteconf',
-			'path' => 'pub/project/siteconf/index.html',
-			'refs' => [
-				{
-					'kind' => 'updated',
-					'name' => 'claude/want-going-on',
-					'note' => '(+1)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1797997066
 		}
 	],
 	'recent' => [
 		{
-			'active' => 1798075925,
+			'active' => 1798077444,
+			'blurb' => 'just conf',
+			'dir' => 'pub/project',
+			'name' => 'siteconf',
+			'path' => 'pub/project/siteconf/index.html'
+		},
+		{
+			'active' => 1798077303,
 			'blurb' => 'git.rapidcow.org without cgit',
 			'dir' => 'pub/www/site',
 			'name' => 'git',
@@ -141,13 +154,6 @@
 			'dir' => 'pub/www/site',
 			'name' => 'man',
 			'path' => 'pub/www/site/man/index.html'
-		},
-		{
-			'active' => 1798023596,
-			'blurb' => 'just conf',
-			'dir' => 'pub/project',
-			'name' => 'siteconf',
-			'path' => 'pub/project/siteconf/index.html'
 		},
 		{
 			'active' => 1797390867,
@@ -180,12 +186,12 @@
 			'path' => 'our/index.html'
 		},
 		{
-			'active' => 1798075925,
+			'active' => 1798077444,
 			'count' => 20,
 			'intro' => 'Public projects',
 			'name' => 'pub',
 			'path' => 'pub/index.html'
 		}
 	],
-	'updated' => 1798075925
+	'updated' => 1798077444
 } -%]

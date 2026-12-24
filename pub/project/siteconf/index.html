@@ -4,25 +4,13 @@
  # GENERATED: gen-repos (edits will be lost)
 -%]
 [% r = {
-	'active' => 1798023596,
+	'active' => 1798077444,
 	'blurb' => 'just conf',
 	'branch' => 'master',
 	'branches' => [
 		{
 			'name' => 'master',
 			'time' => 1798023430
-		},
-		{
-			'name' => 'claude/exit-status',
-			'time' => 1798000815
-		},
-		{
-			'name' => 'claude/want-going-on',
-			'time' => 1797997397
-		},
-		{
-			'name' => 'claude/graph-canonpath',
-			'time' => 1797992016
 		},
 		{
 			'name' => 'workshop/demo-网站',
@@ -33,6 +21,30 @@
 	'desc_html' => '',
 	'dir' => 'pub/project',
 	'events' => [
+		{
+			'more' => 0,
+			'refs' => [
+				{
+					'kind' => 'deleted',
+					'name' => 'claude/exit-status',
+					'note' => '(-1517)',
+					'type' => 'branch'
+				},
+				{
+					'kind' => 'deleted',
+					'name' => 'claude/graph-canonpath',
+					'note' => '(-1506)',
+					'type' => 'branch'
+				},
+				{
+					'kind' => 'deleted',
+					'name' => 'claude/want-going-on',
+					'note' => '(-1513)',
+					'type' => 'branch'
+				}
+			],
+			'time' => 1798077444
+		},
 		{
 			'more' => 0,
 			'refs' => [
@@ -128,18 +140,6 @@
 				}
 			],
 			'time' => 1797996274
-		},
-		{
-			'more' => 0,
-			'refs' => [
-				{
-					'kind' => 'updated',
-					'name' => 'claude/want-going-on',
-					'note' => '(-3+3)',
-					'type' => 'branch'
-				}
-			],
-			'time' => 1797996242
 		}
 	],
 	'guest_ssh' => 0,
@@ -150,10 +150,10 @@
 		'<a href="https://gitee.com/rapidcow/siteconf">https://gitee.com/rapidcow/siteconf</a>.git',
 		'<a href="https://gitcode.com/rapidcow/siteconf">https://gitcode.com/rapidcow/siteconf</a>.git',
 		'<a href="https://tangled.org/rapidcow.org/siteconf">https://tangled.org/rapidcow.org/siteconf</a>.git',
-		'<a href="https://tangled.org/did:plc:6if5z72txm3izpjqn5i6om5n/siteconf">https://tangled.org:did:plc:6if5z72txm3izpjqn5i6om5n/siteconf</a>.git'
+		'<a href="https://tangled.org/did:plc:6if5z72txm3izpjqn5i6om5n/siteconf">https://tangled.org/did:plc:6if5z72txm3izpjqn5i6om5n/siteconf</a>.git'
 	],
 	'name' => 'siteconf',
-	'nbranches' => 5,
+	'nbranches' => 2,
 	'ntags' => 42,
 	'path' => 'pub/project/siteconf/index.html',
 	'tags' => [
@@ -211,6 +211,6 @@
 		'subject' => 'reinstate ${U+ I<hex> }',
 		'time' => 1798023430
 	},
-	'updated' => 1798023596
+	'updated' => 1798077444
 } -%]
 [% PROCESS "${D.skel}/repo.html" -%]
