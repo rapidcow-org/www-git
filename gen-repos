@@ -93,6 +93,7 @@ binmode STDERR, ':encoding(UTF-8)';
 # ------------------------------------------------------------------
 my $REMOTE = <<'SH';
 set -u
+export LANG=C.utf8 LC_CTYPE=C.utf8
 field() { printf '%s\t' "$1"; base64 | tr -d '\n'; printf '\n'; }
 root=$(getent passwd git | cut -d: -f6)
 cd "$root" || exit 1
@@ -144,8 +145,8 @@ sub ssh_run {
 	my @cmd = (split(' ', $ENV{GEN_REPOS_SSH} // 'ssh'), '-o', 'BatchMode=yes',
 		$HOST, 'LOG_DEPTH=' . $LOG_DEPTH, 'sh', '-s', '--', $mode, @args);
 	my $pid = open2(my $out, my $in, @cmd);
-	binmode $in, ':raw';
-	binmode $out, ':raw';
+	binmode $in, ':raw:encoding(UTF-8)';
+	binmode $out, ':raw:encoding(UTF-8)';
 	print {$in} $REMOTE;
 	close $in;
 	my @lines = <$out>;
